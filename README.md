@@ -11,11 +11,11 @@ Both refuse to guess. Every issue names files; every feature idea names its evid
 
 ```mermaid
 graph LR
-    subgraph tend — what exists
-        E1[explore the ladder] --> I[ISSUES.md] --> L1[fix loops → ledgers/]
+    subgraph T ["tend — what exists"]
+        E1["explore the ladder"] --> I["ISSUES.md"] --> L1["fix loops → ledgers/"]
     end
-    subgraph graft — what doesn't
-        E2[explore the field] --> D[DIVERGENCES.md] --> L2[spec or probe verdict]
+    subgraph G ["graft — what doesn't"]
+        E2["explore the field"] --> D["DIVERGENCES.md"] --> L2["spec or probe verdict"]
     end
     I -- "unbuilt idea: handed-to-graft" --> D
     D -- "latent capability: handed-to-tend" --> I
